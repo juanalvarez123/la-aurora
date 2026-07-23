@@ -1,295 +1,397 @@
 <!DOCTYPE html>
 <html lang="es-CO">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La Aurora · Restaurante y cafetería en Pasto</title>
-<meta name="description" content="Restaurante y cafetería en Pasto, Nariño. Ven a almorzar o pasa por la cafetería: buñuelos y empanadas recién fritos, y masa lista para preparar en casa. Domicilios y recogida en tienda.">
-<meta name="theme-color" content="#601616">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Aurora · Opción 3 (todo blanco, sin degradado)</title>
+  <!-- Página de prueba: que Google no la indexe ni compita con index.html -->
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Restaurante y cafetería en Pasto, Nariño. Ven a almorzar o pasa por la cafetería: buñuelos y empanadas recién fritos, y masa lista para preparar en casa. Domicilios y recogida en tienda.">
+  <meta name="theme-color" content="#601616">
 
-<!-- Tipografía de marca: Domine (títulos) + Work Sans (cuerpo) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&family=Work+Sans:ital,wght@0,300..700;1,400&display=swap">
+  <!-- Tipografía de marca: Domine (títulos) + Work Sans (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&family=Work+Sans:ital,wght@0,300..700;1,400&display=swap">
 
-<!-- Open Graph: así se ve el enlace cuando lo compartes por WhatsApp o Facebook -->
-<meta property="og:title" content="La Aurora · Restaurante y cafetería en Pasto">
-<meta property="og:description" content="Restaurante y cafetería. Buñuelos y empanadas recién fritos, y masa lista para preparar en casa. Cl. 10 #26-251, Pasto.">
-<meta property="og:type" content="restaurant">
-<meta property="og:locale" content="es_CO">
-<!-- PENDIENTE: cuando conectemos el dominio y tengas una foto, descoméntalo y ajusta la URL
-<meta property="og:url" content="https://TU-DOMINIO.com">
-<meta property="og:image" content="https://TU-DOMINIO.com/img/portada.jpg">
--->
+  <!-- Open Graph: así se ve el enlace cuando lo compartes por WhatsApp o Facebook -->
+  <meta property="og:title" content="La Aurora · Restaurante y cafetería en Pasto">
+  <meta property="og:description" content="Restaurante y cafetería. Buñuelos y empanadas recién fritos, y masa lista para preparar en casa. Cl. 10 #26-251, Pasto.">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="es_CO">
+  <!-- PENDIENTE: cuando conectemos el dominio y tengas una foto, descoméntalo y ajusta la URL
+  <meta property="og:url" content="https://TU-DOMINIO.com">
+  <meta property="og:image" content="https://TU-DOMINIO.com/img/portada.jpg">
+  -->
 
-<!-- Datos estructurados: ayuda a que Google muestre dirección, teléfono y horarios -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Restaurant",
-  "name": "La Aurora",
-  "description": "Restaurante y cafetería en Pasto. En la cafetería, buñuelos y empanadas recién fritos, y masa lista para preparar en casa.",
-  "servesCuisine": "Colombiana",
-  "priceRange": "$",
-  "telephone": "+57 315 070 2323",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Calle 10 #26-251",
-    "addressLocality": "Pasto",
-    "addressRegion": "Nariño",
-    "postalCode": "520001",
-    "addressCountry": "CO"
-  },
-  "geo": { "@type": "GeoCoordinates", "latitude": 1.2138078, "longitude": -77.2873488 },
-  "sameAs": [
-    "https://www.facebook.com/laaurora.restaurante",
-    "https://www.instagram.com/restaurante.laaurora/"
-  ]
-}
-</script>
+  <!-- Datos estructurados: ayuda a que Google muestre dirección, teléfono y horarios -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "La Aurora",
+      "description": "Restaurante y cafetería en Pasto. En la cafetería, buñuelos y empanadas recién fritos, y masa lista para preparar en casa.",
+      "servesCuisine": "Colombiana",
+      "priceRange": "$",
+      "telephone": "+57 315 070 2323",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle 10 #26-251",
+        "addressLocality": "Pasto",
+        "addressRegion": "Nariño",
+        "postalCode": "520001",
+        "addressCountry": "CO"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 1.2138078, "longitude": -77.2873488 },
+      "sameAs": [
+        "https://www.facebook.com/laaurora.restaurante",
+        "https://www.instagram.com/restaurante.laaurora/"
+      ]
+    }
+  </script>
 
-<style>
-/* ============================================================
-   PALETA DE MARCA "LA AURORA"
-   Primarios ....... amarillo #FFE600 · vino #601616 · gris #DADADA
-   Secundarios ..... verde #8BC34A (Restaurante) · naranja #FFA000 (Buñuelos)
-   El verde identifica el restaurante y el naranja la cafetería
-   con sus buñuelos. No son decoración: señalan la unidad.
-   ============================================================ */
-:root{
-  --amarillo:#FFE600;
-  --vino:#601616;
-  --gris:#DADADA;
-  --naranja:#FFA000;
-  --verde:#8BC34A;
+  <style>
+    /* ============================================================
+       PALETA DE MARCA "LA AURORA"
+       Primarios ....... amarillo #FFE600 · vino #601616 · gris #DADADA
+       Secundarios ..... verde #8BC34A (Restaurante) · naranja #FFA000 (Cafetería)
 
-  /* derivados de la paleta, para fondos y jerarquía */
-  --vino-osc:#4A1010;
-  --verde-osc:#5E9327;      /* verde legible sobre claro */
-  --crema:#FFFDF2;          /* blanco cálido, tinte del amarillo */
-  --crema-2:#F6F3EA;
-  --gris-suave:#F1F0EC;
-  --tinta:#2E2020;
-  --tinta-suave:#6E5757;
-  --borde:rgba(96,22,22,.14);
+       CÓMO SE REPARTE EL COLOR  (esta es la regla, no hay excepciones)
+       verde ...... TODO lo del restaurante: barra, icono, títulos, precios
+       naranja .... TODO lo de la cafetería y los buñuelos, incluida la masa
+       vino ....... SOLO la marca: logo, pie de página y el sello de portada
+       amarillo ... acentos puntuales sobre fondo oscuro
+       El fondo es blanco para que verde y naranja se lean limpios y la
+       diferencia entre las dos unidades salte a la vista.
+       ============================================================ */
+    :root{
+      /* Primarios */
+      --amarillo:#FFE600;
+      --vino:#601616;
+      --gris:#DADADA;
+      /* Secundarios: cada uno identifica una unidad del negocio */
+      --verde:#8BC34A;
+      --naranja:#FFA000;
 
-  --sombra:0 1px 2px rgba(96,22,22,.05), 0 10px 28px rgba(96,22,22,.08);
-  --radio:16px;
-  --ancho:1120px;
-  --titulo:"Domine",Georgia,"Times New Roman",serif;
-  --cuerpo:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{
-  margin:0;background:var(--crema);color:var(--tinta);
-  font-family:var(--cuerpo);font-size:17px;font-weight:400;line-height:1.68;
-  -webkit-font-smoothing:antialiased;
-}
-img{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3,h4{
-  font-family:var(--titulo);font-weight:600;line-height:1.18;
-  letter-spacing:-.005em;color:var(--vino);margin:0;
-}
-.env{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:clamp(20px,5vw,40px)}
-.seccion{padding-block:clamp(56px,9vw,104px)}
-/* que la barra fija no tape los títulos al saltar desde el menú */
-[id]{scroll-margin-top:88px}
-.ico-wa{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em}
+      /* Escala del RESTAURANTE */
+      --verde-osc:#4C7A1C;      /* verde legible sobre blanco */
+      --verde-tinte:#F2F8EA;    /* fondo suave de sus tarjetas */
+      --verde-borde:#D6E8BC;
+      --verde-wa:#128C7E;
 
-/* ---------- Etiqueta de dato pendiente ---------- */
-.pendiente{
-  display:inline-flex;align-items:center;gap:6px;
-  font-family:var(--cuerpo);font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
-  color:var(--vino);background:#FFF8CC;border:1px dashed var(--naranja);
-  padding:3px 10px;border-radius:999px;vertical-align:middle;white-space:nowrap;
-}
+      /* Escala de la CAFETERÍA */
+      --naranja-osc:#9C5600;    /* naranja legible sobre blanco */
+      --naranja-tinte:#FFF7E9;
+      --naranja-borde:#FFDFA6;
+      --naranja-prof:#4E2C00;   /* fondo oscuro de la franja de la masa */
 
-/* ---------- Barra superior ---------- */
-.barra{
-  position:sticky;top:0;z-index:50;
-  background:rgba(255,253,242,.88);backdrop-filter:blur(12px);
-  border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s;
-}
-.barra.pegada{border-bottom-color:var(--borde);box-shadow:0 4px 20px rgba(96,22,22,.06)}
-.barra .env{display:flex;align-items:center;gap:24px;height:70px}
-.marca{
-  display:flex;align-items:center;gap:11px;text-decoration:none;
-  font-family:var(--titulo);font-size:22px;font-weight:600;color:var(--vino);letter-spacing:-.01em;
-}
-.marca svg{flex:none}
-.nav{margin-left:auto;display:flex;gap:30px}
-.nav a{
-  text-decoration:none;font-size:15px;font-weight:500;color:var(--tinta-suave);
-  padding-block:5px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
-}
-.nav a:hover{color:var(--vino);border-bottom-color:var(--amarillo)}
-@media (max-width:860px){.nav{display:none}}
+      --vino-osc:#4A1010;
 
-/* ---------- Botones ---------- */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  font-family:var(--cuerpo);font-size:16px;font-weight:600;text-decoration:none;
-  padding:14px 27px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;
-  transition:transform .18s ease,box-shadow .18s ease,background .18s,color .18s;
-}
-.btn:hover{transform:translateY(-2px)}
-.btn:active{transform:translateY(0)}
-.btn-1{background:var(--vino);color:#fff;box-shadow:0 6px 20px rgba(96,22,22,.26)}
-.btn-1:hover{background:var(--vino-osc);box-shadow:0 12px 28px rgba(96,22,22,.32)}
-.btn-2{background:var(--amarillo);color:var(--vino);box-shadow:0 6px 20px rgba(0,0,0,.18)}
-.btn-2:hover{background:#FFEE4D}
-.btn-linea{border-color:var(--gris);color:var(--vino);background:transparent}
-.btn-linea:hover{border-color:var(--vino);background:rgba(96,22,22,.04)}
+      /* Neutros sobre blanco */
+      --blanco:#fff;
+      --papel:#FAFAF9;          /* secciones alternas, apenas un tono */
+      --gris-suave:#F5F5F3;
+      --tinta:#241D1D;          /* texto y títulos */
+      --tinta-suave:#6C6461;
+      --borde:#E7E5E1;
 
-/* ---------- Portada ---------- */
-.portada{position:relative;overflow:hidden;padding-block:clamp(52px,9vw,104px)}
-.portada::before{
-  content:"";position:absolute;inset:0;z-index:0;
-  background:
-    radial-gradient(58% 68% at 79% 20%, rgba(255,230,0,.42), transparent 62%),
-    radial-gradient(44% 56% at 10% 84%, rgba(139,195,74,.20), transparent 66%);
-}
-.portada .env{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,72px);align-items:center}
-@media (max-width:880px){.portada .env{grid-template-columns:1fr;gap:44px}}
-.sello{
-  display:inline-flex;align-items:center;gap:9px;
-  font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
-  color:var(--vino);background:var(--amarillo);
-  padding:7px 16px;border-radius:999px;margin-bottom:22px;
-}
-.sello .punto{width:7px;height:7px;border-radius:50%;background:var(--vino)}
-.portada h1{font-size:clamp(38px,6.2vw,66px);margin-bottom:20px;letter-spacing:-.02em}
-.portada h1 em{font-style:normal;display:block;color:var(--naranja)}
-.entrada{font-size:clamp(17px,2.1vw,19.5px);color:var(--tinta-suave);max-width:48ch;margin:0 0 32px}
-.acciones{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.dato-rapido{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:32px}
-.dato-rapido span{
-  display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500;
-  color:var(--vino);background:rgba(255,255,255,.7);border:1px solid var(--borde);
-  padding:6px 14px;border-radius:999px;
-}
+      --sombra:0 1px 2px rgba(24,20,20,.04), 0 10px 28px rgba(24,20,20,.07);
+      --radio:16px;
+      --ancho:1120px;
+      --titulo:"Domine",Georgia,"Times New Roman",serif;
+      --cuerpo:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+    body{
+      margin:0;background:var(--blanco);color:var(--tinta);
+      font-family:var(--cuerpo);font-size:17px;font-weight:400;line-height:1.68;
+      -webkit-font-smoothing:antialiased;
+    }
+    img{max-width:100%;display:block}
+    a{color:inherit}
+    /* Los títulos van en tinta neutra. El color lo pone cada unidad,
+       no el título por defecto: así verde y naranja significan algo. */
+    h1,h2,h3,h4{
+      font-family:var(--titulo);font-weight:600;line-height:1.18;
+      letter-spacing:-.005em;color:var(--tinta);margin:0;
+    }
+    .env{width:100%;max-width:var(--ancho);margin-inline:auto;padding-inline:clamp(20px,5vw,40px)}
+    .seccion{padding-block:clamp(56px,9vw,52px)}
+    /* que la barra fija no tape los títulos al saltar desde el menú */
+    [id]{scroll-margin-top:96px}
+    .ico-wa{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em}
 
-/* Ilustración del buñuelo (mientras llegan las fotos) */
-.ilustra{position:relative;aspect-ratio:1;max-width:430px;margin-inline:auto;width:100%}
-.ilustra svg{width:100%;height:100%;filter:drop-shadow(0 22px 46px rgba(96,22,22,.22))}
-.gira{transform-origin:center;animation:gira 46s linear infinite}
-@keyframes gira{to{transform:rotate(360deg)}}
+    /* ---------- Etiqueta de dato pendiente ---------- */
+    .pendiente{
+      display:inline-flex;align-items:center;gap:6px;
+      font-family:var(--cuerpo);font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+      color:var(--vino);background:#FFF8CC;border:1px dashed var(--naranja);
+      padding:3px 10px;border-radius:999px;vertical-align:middle;white-space:nowrap;
+    }
 
-/* ---------- Títulos de sección ---------- */
-.titulo-sec{text-align:center;max-width:36ch;margin:0 auto clamp(38px,6vw,58px)}
-.titulo-sec h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:14px;letter-spacing:-.015em}
-.titulo-sec p{color:var(--tinta-suave);margin:0;font-size:17.5px}
+    /* ---------- Barra superior ---------- */
+    .barra{
+      position:sticky;top:0;z-index:50;
+      background:rgba(255,255,255,.9);backdrop-filter:blur(12px);
+      border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s;
+    }
+    .barra.pegada{border-bottom-color:var(--borde);box-shadow:0 4px 20px rgba(24,20,20,.06)}
+    .barra .env{display:flex;align-items:center;gap:24px;height:78px}
 
-/* ---------- Las dos unidades ---------- */
-.unidades{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-@media (max-width:880px){.unidades{grid-template-columns:1fr}}
-.unidad{
-  position:relative;background:#fff;border:1px solid var(--gris);border-radius:var(--radio);
-  padding:clamp(28px,3.4vw,40px);box-shadow:var(--sombra);overflow:hidden;
-}
-.unidad::before{content:"";position:absolute;inset:0 0 auto;height:5px}
-.u-restaurante::before{background:var(--verde)}
-.u-cafeteria::before{background:var(--naranja)}
-.unidad .cabeza{display:flex;align-items:center;gap:14px;margin-bottom:20px}
-.unidad .ico{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;flex:none}
-.u-restaurante .ico{background:var(--verde)}
-.u-cafeteria .ico{background:var(--naranja)}
-.unidad .rotulo{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-suave);display:block;margin-bottom:2px}
-.unidad h3{font-size:clamp(24px,2.9vw,30px);letter-spacing:-.015em}
-.unidad>p{color:var(--tinta-suave);font-size:16.5px;margin:0 0 22px}
-.fichas{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px}
-.fichas li{
-  font-size:14.5px;font-weight:500;color:var(--vino);
-  background:var(--crema-2);border:1px solid var(--gris);padding:7px 15px;border-radius:999px;
-}
-.u-cafeteria .fichas li.destacada{background:#FFF3D6;border-color:var(--naranja)}
-.nota-unidad{margin:20px 0 0;font-size:14.5px;color:var(--tinta-suave);line-height:1.55}
+    /* ---------- Marca: AQUÍ VA TU LOGO ---------- */
+    .marca{
+      display:flex;align-items:center;gap:11px;text-decoration:none;
+      font-family:var(--titulo);font-size:22px;font-weight:600;color:var(--vino);letter-spacing:-.01em;
+    }
+    .marca svg{flex:none}
+    /* Cuando pongas la imagen, este es el tamaño que tomará */
+    .marca img{height:100px;width:auto;flex:none}
+    .pie .marca img{height:56px}
+    /* Caja provisional mientras no llega el logo. Se borra al poner la imagen. */
+    .logo-ph{
+      display:grid;place-items:center;flex:none;height:50px;width:172px;
+      border:1.5px dashed var(--naranja);border-radius:10px;background:var(--naranja-tinte);
+      font-family:var(--cuerpo);font-size:10px;font-weight:600;letter-spacing:.07em;
+      text-transform:uppercase;color:var(--naranja-osc);line-height:1.3;text-align:center;padding:4px;
+    }
+    .pie .logo-ph{
+      height:56px;width:186px;border-color:rgba(255,255,255,.4);
+      background:rgba(255,255,255,.07);color:rgba(255,253,242,.8);
+    }
+    .nav{margin-left:auto;display:flex;gap:30px}
+    /* Cada enlace de unidad lleva un punto con su color: el menú también
+       enseña quién es quién antes de que bajes. */
+    .nav a{
+      display:inline-flex;align-items:center;gap:7px;
+      text-decoration:none;font-size:15px;font-weight:500;color:var(--tinta-suave);
+      padding-block:5px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+    }
+    .nav a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gris)}
+    .nav a.n-rest::before{background:var(--verde)}
+    .nav a.n-caf::before{background:var(--naranja)}
+    .nav a:hover{color:var(--tinta);border-bottom-color:var(--gris)}
+    .nav a.n-rest:hover{color:var(--verde-osc);border-bottom-color:var(--verde)}
+    .nav a.n-caf:hover{color:var(--naranja-osc);border-bottom-color:var(--naranja)}
+    @media (max-width:860px){.nav{display:none}}
 
-/* ---------- Franja de la masa ---------- */
-.franja{background:var(--vino);color:var(--crema);position:relative;overflow:hidden}
-.franja::before{
-  content:"";position:absolute;inset:0;
-  background:radial-gradient(40% 90% at 90% 50%, rgba(255,230,0,.14), transparent 70%);
-}
-.franja .env{
-  position:relative;display:grid;grid-template-columns:1fr auto;gap:clamp(28px,5vw,60px);align-items:center;
-  padding-block:clamp(52px,7vw,80px);
-}
-@media (max-width:820px){.franja .env{grid-template-columns:1fr}}
-.franja .rotulo{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--naranja);display:block;margin-bottom:10px}
-.franja h2{font-size:clamp(28px,4.2vw,42px);color:var(--amarillo);margin-bottom:14px;letter-spacing:-.015em}
-.franja p{margin:0;color:rgba(255,253,242,.86);max-width:52ch;font-size:17px}
+    /* ---------- Botones ---------- */
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:9px;
+      font-family:var(--cuerpo);font-size:16px;font-weight:600;text-decoration:none;
+      padding:14px 27px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;
+      transition:transform .18s ease,box-shadow .18s ease,background .18s,color .18s;
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn:active{transform:translateY(0)}
+    /* Verde: el pedido al restaurante (y el verde de WhatsApp ayuda) */
+    .btn-1{background:var(--verde-wa);color:#fff;box-shadow:0 6px 20px rgba(76,122,28,.28)}
+    .btn-1:hover{background:#3E6615;box-shadow:0 12px 28px rgba(76,122,28,.34)}
+    /* Amarillo sobre fondo oscuro: la franja de la masa */
+    .btn-2{background:var(--amarillo);color:var(--naranja-prof);box-shadow:0 6px 20px rgba(0,0,0,.22)}
+    .btn-2:hover{background:#FFEE4D}
+    /* Naranja: lo que pertenece a la cafetería */
+    .btn-caf{background:var(--naranja);color:#3B2100;box-shadow:0 6px 20px rgba(255,160,0,.32)}
+    .btn-caf:hover{background:#FFB22E}
+    .btn-linea{border-color:var(--gris);color:var(--tinta);background:transparent}
+    .btn-linea:hover{border-color:var(--tinta-suave);background:var(--papel)}
 
-/* ---------- Menú ---------- */
-.menu-doble{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,56px);max-width:940px;margin-inline:auto}
-@media (max-width:820px){.menu-doble{grid-template-columns:1fr}}
-.grupo{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:20px;padding-bottom:12px;margin-bottom:6px;border-bottom:2px solid var(--gris)}
-.grupo::before{content:"";width:12px;height:12px;border-radius:50%;flex:none}
-.grupo.g-rest::before{background:var(--verde)}
-.grupo.g-caf::before{background:var(--naranja)}
-.plato{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid var(--gris)}
-.plato:last-child{border-bottom:0}
-.plato .n{font-weight:600;font-size:16.5px;color:var(--vino)}
-.plato .d{font-size:14.5px;color:var(--tinta-suave);margin-top:1px;line-height:1.5}
-.plato .guia{flex:1;border-bottom:1px dotted var(--gris);transform:translateY(-5px)}
-.plato .p{font-weight:600;color:var(--vino);white-space:nowrap;font-variant-numeric:tabular-nums}
-.aviso{
-  max-width:940px;margin:34px auto 0;padding:20px 24px;border-radius:12px;
-  background:#FFFBE0;border:1px dashed var(--naranja);color:var(--tinta);font-size:15px;line-height:1.6;
-}
-.aviso code{background:rgba(96,22,22,.07);padding:1px 6px;border-radius:5px;font-size:13.5px}
+    /* ---------- Portada ----------
+       OPCIÓN 3: la portada va sobre blanco limpio, sin degradados.
+       El color lo pone solo el buñuelo; el fondo no compite con él.  */
+    .portada{position:relative;overflow:hidden;padding-block:clamp(52px,9vw,52px)}
+    .portada .env{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,72px);align-items:center}
+    @media (max-width:880px){.portada .env{grid-template-columns:1fr;gap:44px}}
+    .sello{
+      display:inline-flex;align-items:center;gap:9px;
+      font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+      color:var(--vino);background:var(--amarillo);
+      padding:7px 16px;border-radius:999px;margin-bottom:22px;
+    }
+    .sello .punto{width:7px;height:7px;border-radius:50%;background:var(--vino)}
+    /* La primera línea del titular es el restaurante (verde) y la
+       segunda la cafetería (naranja): la diferencia empieza aquí. */
+    .portada h1{font-size:clamp(38px,6.2vw,66px);margin-bottom:20px;letter-spacing:-.02em}
+    .portada h1 em{font-style:normal;display:block;color:var(--naranja-osc)}
+    .entrada{font-size:clamp(17px,2.1vw,19.5px);color:var(--tinta-suave);max-width:48ch;margin:0 0 32px}
+    .entrada b{font-weight:600}
+    .entrada .r{color:var(--verde-osc)}
+    .entrada .c{color:var(--naranja-osc)}
+    .acciones{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+    .dato-rapido{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:32px}
+    .dato-rapido span{
+      display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500;
+      color:var(--tinta);background:var(--blanco);border:1px solid var(--borde);
+      padding:6px 14px;border-radius:999px;
+    }
 
-/* ---------- Ubicación y horarios ---------- */
-.doble{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,52px);align-items:start}
-@media (max-width:880px){.doble{grid-template-columns:1fr}}
-.mapa{
-  border-radius:var(--radio);overflow:hidden;border:1px solid var(--gris);
-  box-shadow:var(--sombra);aspect-ratio:4/3;background:var(--crema-2);
-}
-.mapa iframe{width:100%;height:100%;border:0;display:block}
-.horario{list-style:none;margin:0 0 22px;padding:0}
-.horario li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--gris);font-size:16px}
-.horario li:last-child{border-bottom:0}
-.horario .dia{color:var(--tinta-suave)}
-.horario .hr{font-weight:600;color:var(--vino);font-variant-numeric:tabular-nums}
-.contacto-fila{display:flex;align-items:flex-start;gap:13px;margin-bottom:20px}
-.contacto-fila>svg{flex:none;margin-top:3px;color:var(--verde-osc)}
-.contacto-fila a{color:var(--vino);text-decoration:none;border-bottom:1px solid var(--gris);font-weight:500}
-.contacto-fila a:hover{border-bottom-color:var(--vino)}
-.enlace-wa{display:inline-flex;align-items:center;gap:7px}
+    /* Ilustración del buñuelo (mientras llegan las fotos)
+       OPCIÓN 3: sin plato ni aros alrededor. Solo el buñuelo, suelto
+       sobre el blanco, con una sombra suave que le da profundidad.   */
+    .ilustra{position:relative;aspect-ratio:1;max-width:430px;margin-inline:auto;width:100%}
+    .ilustra svg{width:100%;height:100%;filter:drop-shadow(0 20px 40px rgba(196,106,0,.28))}
+    .gira{transform-origin:center;animation:gira 46s linear infinite}
+    @keyframes gira{to{transform:rotate(360deg)}}
 
-/* ---------- Pie ---------- */
-.pie{background:var(--vino);color:rgba(255,253,242,.74);padding-block:54px 34px;font-size:15px}
-.pie .env{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:38px}
-@media (max-width:760px){.pie .env{grid-template-columns:1fr;gap:28px}}
-.pie h4{
-  font-family:var(--cuerpo);font-size:12px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
-  color:var(--amarillo);margin:0 0 15px;
-}
-.pie a{color:rgba(255,253,242,.85);text-decoration:none}
-.pie a:hover{color:var(--amarillo)}
-.pie ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.pie li{display:flex;align-items:center;gap:8px}
-.pie .marca{color:var(--crema);margin-bottom:13px}
-.legal{border-top:1px solid rgba(255,253,242,.16);margin-top:40px;padding-top:22px;font-size:13.5px;color:rgba(255,253,242,.55)}
+    /* ---------- Títulos de sección ---------- */
+    .titulo-sec{text-align:center;max-width:60ch;margin:0 auto clamp(38px,6vw,58px)}
+    .titulo-sec h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:14px;letter-spacing:-.015em}
+    .titulo-sec p{color:var(--tinta-suave);margin:0;font-size:17.5px}
 
-/* ---------- Botón flotante de WhatsApp ---------- */
-.flotante{
-  position:fixed;right:20px;bottom:20px;z-index:60;color:var(--vino);
-  width:58px;height:58px;border-radius:50%;background:var(--verde);
-  display:grid;place-items:center;box-shadow:0 8px 26px rgba(96,22,22,.34);
-  transition:transform .2s ease;
-}
-.flotante:hover{transform:scale(1.08)}
-.flotante svg{width:31px;height:31px}
+    /* ---------- Las dos unidades ----------
+       Cada tarjeta se pinta entera con el color de su unidad: fondo,
+       borde, icono, título y etiquetas. Puestas lado a lado, no hay
+       forma de confundir el restaurante con la cafetería.            */
+    .unidades{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+    @media (max-width:880px){.unidades{grid-template-columns:1fr}}
+    .unidad{
+      position:relative;border:1px solid var(--gris);border-radius:var(--radio);
+      padding:clamp(28px,3.4vw,40px);box-shadow:var(--sombra);overflow:hidden;
+    }
+    .unidad::before{content:"";position:absolute;inset:0 0 auto;height:6px}
+    .u-restaurante{background:var(--verde-tinte);border-color:var(--verde-borde)}
+    .u-cafeteria{background:var(--naranja-tinte);border-color:var(--naranja-borde)}
+    .u-restaurante::before{background:var(--verde)}
+    .u-cafeteria::before{background:var(--naranja)}
+    .unidad .cabeza{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+    .unidad .ico{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;flex:none}
+    .u-restaurante .ico{background:var(--verde-osc)}
+    .u-cafeteria .ico{background:var(--naranja)}
+    .unidad .rotulo{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:2px}
+    .u-restaurante .rotulo{color:var(--verde-osc)}
+    .u-cafeteria .rotulo{color:var(--naranja-osc)}
+    .unidad h3{font-size:clamp(24px,2.9vw,30px);letter-spacing:-.015em}
+    .u-restaurante h3{color:var(--verde-osc)}
+    .u-cafeteria h3{color:var(--naranja-osc)}
+    .unidad>p{color:var(--tinta-suave);font-size:16.5px;margin:0 0 22px}
+    .fichas{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:9px}
+    .fichas li{
+      font-size:14.5px;font-weight:500;
+      background:var(--blanco);border:1px solid var(--gris);padding:7px 15px;border-radius:999px;
+    }
+    .u-restaurante .fichas li{color:var(--verde-osc);border-color:var(--verde-borde)}
+    .u-restaurante .fichas li.destacada{background:var(--verde);border-color:var(--verde);color:#3B2100;font-weight:600}
+    .u-cafeteria .fichas li{color:var(--naranja-osc);border-color:var(--naranja-borde)}
+    /* Buñuelos y empanadas van en naranja pleno: son la especialidad */
+    .u-cafeteria .fichas li.destacada{background:var(--naranja);border-color:var(--naranja);color:#3B2100;font-weight:600}
+    .nota-unidad{margin:20px 0 0;font-size:14.5px;color:var(--tinta-suave);line-height:1.55}
 
-/* ---------- Aparición al hacer scroll ---------- */
-.revela{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.revela.visible{opacity:1;transform:none}
-</style>
+    /* ---------- Franja de la masa ----------
+       La masa sale de la cafetería, así que la franja va en la escala
+       del naranja (antes era vino, que la leía como algo del restaurante). */
+    .franja{background:var(--naranja-prof);color:#FFF6E9;position:relative;overflow:hidden}
+    .franja::before{
+      content:"";position:absolute;inset:0;
+      background:
+              radial-gradient(40% 90% at 90% 50%, rgba(255,230,0,.16), transparent 70%),
+              radial-gradient(50% 100% at 12% 100%, rgba(255,160,0,.20), transparent 70%);
+    }
+    .franja .env{
+      position:relative;display:grid;grid-template-columns:1fr auto;gap:clamp(28px,5vw,60px);align-items:center;
+      padding-block:clamp(52px,7vw,80px);
+    }
+    @media (max-width:820px){.franja .env{grid-template-columns:1fr}}
+    .franja .rotulo{
+      display:inline-flex;align-items:center;gap:8px;
+      font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+      color:var(--naranja-prof);background:var(--naranja);
+      padding:5px 13px;border-radius:999px;margin-bottom:14px;
+    }
+    .franja h2{font-size:clamp(28px,4.2vw,42px);color:var(--amarillo);margin-bottom:14px;letter-spacing:-.015em}
+    .franja p{margin:0;color:rgba(255,246,233,.86);max-width:52ch;font-size:17px}
+
+    /* ---------- Menú ----------
+       Ya no son dos listas sueltas: cada una es una tarjeta con el
+       color de su unidad, para que se lea "esto es del restaurante,
+       esto es de la cafetería" sin tener que ir al encabezado.       */
+    .menu-doble{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,34px);max-width:980px;margin-inline:auto;align-items:start}
+    @media (max-width:820px){.menu-doble{grid-template-columns:1fr}}
+    .columna{
+      background:var(--blanco);border:1px solid var(--gris);border-top-width:5px;
+      border-radius:var(--radio);padding:clamp(22px,3vw,32px);box-shadow:var(--sombra);
+    }
+    .c-rest{border-color:var(--verde-borde);border-top-color:var(--verde)}
+    .c-caf{border-color:var(--naranja-borde);border-top-color:var(--naranja)}
+    .grupo{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:21px;padding-bottom:12px;margin-bottom:6px;border-bottom:2px solid var(--gris)}
+    .grupo::before{content:"";width:12px;height:12px;border-radius:50%;flex:none}
+    .grupo.g-rest{color:var(--verde-osc);border-bottom-color:var(--verde-borde)}
+    .grupo.g-caf{color:var(--naranja-osc);border-bottom-color:var(--naranja-borde)}
+    .grupo.g-rest::before{background:var(--verde)}
+    .grupo.g-caf::before{background:var(--naranja)}
+    .plato{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid var(--borde)}
+    .plato:last-child{border-bottom:0}
+    .plato .n{font-weight:600;font-size:16.5px;color:var(--tinta)}
+    .plato .d{font-size:14.5px;color:var(--tinta-suave);margin-top:1px;line-height:1.5}
+    .plato .guia{flex:1;border-bottom:1px dotted var(--gris);transform:translateY(-5px)}
+    /* El precio se tiñe del color de la unidad: es el dato que se busca */
+    .plato .p{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+    .c-rest .plato .p{color:var(--verde-osc)}
+    .c-caf .plato .p{color:var(--naranja-osc)}
+
+    /* Leyenda: enseña el código de color una sola vez */
+    .leyenda{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 18px;margin:-20px 0 clamp(30px,4vw,42px)}
+    .leyenda span{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--tinta-suave)}
+    .leyenda span::before{content:"";width:11px;height:11px;border-radius:50%}
+    .leyenda .l-rest::before{background:var(--verde)}
+    .leyenda .l-caf::before{background:var(--naranja)}
+
+    .aviso{
+      max-width:980px;margin:34px auto 0;padding:20px 24px;border-radius:12px;
+      background:#FFFBE0;border:1px dashed var(--naranja);color:var(--tinta);font-size:15px;line-height:1.6;
+    }
+    .aviso code{background:rgba(24,20,20,.06);padding:1px 6px;border-radius:5px;font-size:13.5px}
+
+    /* ---------- Ubicación y horarios ---------- */
+    .doble{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,52px);align-items:start}
+    @media (max-width:880px){.doble{grid-template-columns:1fr}}
+    .mapa{
+      border-radius:var(--radio);overflow:hidden;border:1px solid var(--gris);
+      box-shadow:var(--sombra);aspect-ratio:4/3;background:var(--gris-suave);
+    }
+    .mapa iframe{width:100%;height:100%;border:0;display:block}
+    .horario{list-style:none;margin:0 0 22px;padding:0}
+    .horario li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--borde);font-size:16px}
+    .horario li:last-child{border-bottom:0}
+    .horario .dia{color:var(--tinta-suave)}
+    .horario .hr{font-weight:600;color:var(--tinta);font-variant-numeric:tabular-nums}
+    .contacto-fila{display:flex;align-items:flex-start;gap:13px;margin-bottom:20px}
+    .contacto-fila>svg{flex:none;margin-top:3px;color:var(--verde-osc)}
+    .contacto-fila a{color:var(--verde-osc);text-decoration:none;border-bottom:1px solid var(--verde-borde);font-weight:500}
+    .contacto-fila a:hover{border-bottom-color:var(--verde-osc)}
+    .enlace-wa{display:inline-flex;align-items:center;gap:7px}
+
+    /* ---------- Pie ----------
+       Aquí sí manda el vino: es el color institucional de la marca,
+       el que cierra la página y agrupa las dos unidades bajo un techo. */
+    .pie{background:var(--vino);color:rgba(255,253,242,.74);padding-block:54px 34px;font-size:15px}
+    .pie .env{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:38px}
+    @media (max-width:760px){.pie .env{grid-template-columns:1fr;gap:28px}}
+    .pie h4{
+      font-family:var(--cuerpo);font-size:12px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;
+      color:var(--amarillo);margin:0 0 15px;
+    }
+    .pie a{color:rgba(255,253,242,.85);text-decoration:none}
+    .pie a:hover{color:var(--amarillo)}
+    .pie ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+    .pie li{display:flex;align-items:center;gap:8px}
+    .pie .marca{color:#FFFDF2;margin-bottom:13px}
+    .legal{border-top:1px solid rgba(255,253,242,.16);margin-top:40px;padding-top:22px;font-size:13.5px;color:rgba(255,253,242,.55)}
+
+    /* ---------- Botón flotante de WhatsApp ---------- */
+    .flotante{
+      position:fixed;right:20px;bottom:20px;z-index:60;color:#fff;
+      width:58px;height:58px;border-radius:50%;background:var(--verde-wa);
+      display:grid;place-items:center;box-shadow:0 8px 26px rgba(24,20,20,.3);
+      transition:transform .2s ease;
+    }
+    .flotante:hover{transform:scale(1.08)}
+    .flotante svg{width:31px;height:31px}
+
+    /* ---------- Aparición al hacer scroll ---------- */
+    .revela{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .revela.visible{opacity:1;transform:none}
+  </style>
 </head>
 <body>
 
@@ -303,20 +405,18 @@ h1,h2,h3,h4{
 <!-- ============ BARRA ============ -->
 <header class="barra" id="barra">
   <div class="env">
-    <a class="marca" href="#inicio">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
-        <circle cx="17" cy="17" r="15" fill="#FFA000"/>
-        <circle cx="17" cy="17" r="4.6" fill="#FFFDF2"/>
-        <circle cx="10.4" cy="12.2" r="1.6" fill="#601616" opacity=".55"/>
-        <circle cx="23.4" cy="13" r="1.2" fill="#601616" opacity=".55"/>
-        <circle cx="21.6" cy="23.4" r="1.6" fill="#601616" opacity=".55"/>
-        <circle cx="11" cy="22.2" r="1.1" fill="#601616" opacity=".55"/>
-      </svg>
-      La Aurora
+    <!-- ==========================================================
+         LOGO — PLACEHOLDER
+         Cuando tengas la imagen: guárdala como  img/logo.png
+         (o .svg / .webp), borra el <span class="logo-ph"> de abajo
+         y descomenta el <img>. Se verá a 50 px de alto.
+         ========================================================== -->
+    <a class="marca" href="#inicio" aria-label="La Aurora · inicio">
+      <img src="assets/logo.svg" alt="La Aurora">
     </a>
     <nav class="nav" aria-label="Principal">
-      <a href="#restaurante">Restaurante</a>
-      <a href="#cafeteria">Cafetería</a>
+      <a class="n-rest" href="#restaurante">Restaurante</a>
+      <a class="n-caf" href="#cafeteria">Cafetería</a>
       <a href="#menu">Menú</a>
       <a href="#ubicacion">Ubicación</a>
     </nav>
@@ -325,267 +425,247 @@ h1,h2,h3,h4{
 
 <main id="inicio">
 
-<!-- ============ PORTADA ============ -->
-<section class="portada">
-  <div class="env">
-    <div>
-      <span class="sello"><span class="punto"></span> Restaurante y cafetería · Pasto</span>
-      <h1>La mesa de siempre,<em>y el buñuelo que la acompaña.</em></h1>
-      <p class="entrada">
-        Somos un restaurante en el corazón de Pasto. Y al lado, nuestra cafetería, de donde
-        salen cada día los buñuelos y las empanadas que nos hicieron conocidos.
-      </p>
-      <div class="acciones">
-        <a class="btn btn-1" href="https://wa.me/573150702323?text=Hola%20La%20Aurora%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">
-          <svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>
-          Pedir por WhatsApp
-        </a>
-        <a class="btn btn-linea" href="#menu">Ver el menú</a>
-      </div>
-      <div class="dato-rapido">
-        <span>🍽️ Mesa en el local</span>
-        <span>🛵 Domicilio</span>
-        <span>🛍️ Recoges en tienda</span>
-      </div>
-    </div>
-
-    <div class="ilustra" aria-hidden="true">
-      <svg viewBox="0 0 400 400">
-        <defs>
-          <radialGradient id="fritura" cx="38%" cy="32%">
-            <stop offset="0%" stop-color="#FFE600"/>
-            <stop offset="52%" stop-color="#FFA000"/>
-            <stop offset="100%" stop-color="#C46A00"/>
-          </radialGradient>
-        </defs>
-        <!-- el plato: recuerda que primero es un restaurante -->
-        <circle cx="200" cy="200" r="178" fill="#fff" opacity=".62"/>
-        <circle cx="200" cy="200" r="163" fill="none" stroke="#8BC34A" stroke-width="3" opacity=".5"/>
-        <circle cx="200" cy="200" r="152" fill="none" stroke="#601616" stroke-width="1.5" opacity=".14"/>
-        <g class="gira">
-          <circle cx="200" cy="200" r="132" fill="url(#fritura)"/>
-          <g fill="#601616" opacity=".26">
-            <circle cx="152" cy="134" r="11"/><circle cx="246" cy="149" r="8.5"/>
-            <circle cx="266" cy="226" r="12"/><circle cx="186" cy="266" r="9.5"/>
-            <circle cx="130" cy="214" r="7.5"/><circle cx="214" cy="197" r="6.5"/>
-            <circle cx="165" cy="189" r="5"/><circle cx="236" cy="272" r="5.5"/>
-          </g>
-          <g fill="#FFE600" opacity=".6">
-            <circle cx="173" cy="155" r="5.5"/><circle cx="226" cy="238" r="6.5"/>
-            <circle cx="144" cy="248" r="4.5"/><circle cx="258" cy="182" r="4.5"/>
-          </g>
-        </g>
-        <g stroke="#601616" stroke-width="6" stroke-linecap="round" fill="none" opacity=".26">
-          <path d="M168 46c-14-14 14-24 0-38"/>
-          <path d="M204 34c-14-14 14-24 0-38"/>
-          <path d="M240 46c-14-14 14-24 0-38"/>
-        </g>
-      </svg>
-    </div>
-  </div>
-</section>
-
-<!-- ============ LAS DOS UNIDADES ============ -->
-<section class="seccion" id="unidades">
-  <div class="env">
-    <div class="titulo-sec revela">
-      <h2>Una casa, dos maneras de disfrutarla</h2>
-      <p>Siéntate a almorzar en el restaurante, o pasa rápido por la cafetería.</p>
-    </div>
-
-    <div class="unidades">
-
-      <article class="unidad u-restaurante revela" id="restaurante">
-        <div class="cabeza">
-          <div class="ico">
-            <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 3v7a2.5 2.5 0 0 0 5 0V3"/><path d="M6.5 10v11"/>
-              <path d="M17.5 3c-1.7 1.3-2.5 3.3-2.5 5.5 0 1.7.8 2.9 2.5 3.2V21"/>
-            </svg>
-          </div>
-          <div>
-            <span class="rotulo">La unidad principal</span>
-            <h3>El restaurante</h3>
-          </div>
-        </div>
-        <p>
-          El corazón del negocio. Ven a sentarte, pide a la mesa y come tranquilo,
-          con la sazón de casa que llevamos años sirviendo en la Calle 10.
-        </p>
-        <ul class="fichas">
-          <li>Servicio a la mesa</li>
-          <li>Para llevar</li>
-          <li>Domicilio</li>
-        </ul>
-        <p class="nota-unidad">
-          <span class="pendiente">Falta tu información</span><br>
-          Cuéntame qué sirven — almuerzos, platos a la carta, desayunos — y lo detallo aquí.
-        </p>
-      </article>
-
-      <article class="unidad u-cafeteria revela" id="cafeteria">
-        <div class="cabeza">
-          <div class="ico">
-            <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 8h12v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/>
-              <path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M7 4v2M11 3v3"/>
-            </svg>
-          </div>
-          <div>
-            <span class="rotulo">Y su cafetería</span>
-            <h3>Los buñuelos</h3>
-          </div>
-        </div>
-        <p>
-          De la cafetería sale lo que más nos piden: buñuelos y empanadas recién fritos,
-          acompañados de un café caliente. Perfectos para el desayuno o las onces.
-        </p>
-        <ul class="fichas">
-          <li class="destacada">Buñuelos</li>
-          <li class="destacada">Empanadas</li>
-          <li>Café</li>
-          <li>Masa para llevar</li>
-        </ul>
-        <p class="nota-unidad">
-          Nuestra especialidad, y la razón por la que la gente vuelve:
-          dorados por fuera, suaves por dentro.
-        </p>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============ FRANJA: LA MASA ============ -->
-<section class="franja" id="masa">
-  <div class="env revela">
-    <div>
-      <span class="rotulo">De la cafetería</span>
-      <h2>La masa lista, para tu casa</h2>
-      <p>
-        ¿Reunión familiar, novena o antojo de domingo? Te vendemos la masa ya preparada
-        para que solo tengas que freírla. El sabor de La Aurora, en tu propia cocina.
-      </p>
-    </div>
-    <a class="btn btn-2" href="https://wa.me/573150702323?text=Hola%2C%20quiero%20pedir%20masa%20lista%20para%20bu%C3%B1uelos" target="_blank" rel="noopener">
-      <svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>
-      Pedir masa
-    </a>
-  </div>
-</section>
-
-<!-- ============ MENÚ ============ -->
-<section class="seccion" id="menu">
-  <div class="env">
-    <div class="titulo-sec revela">
-      <h2>Nuestro menú</h2>
-      <p>Lo del restaurante y lo de la cafetería, en un solo lugar.</p>
-    </div>
-
-    <div class="menu-doble revela">
-
-      <!-- EDITA AQUÍ (restaurante): cambia nombres, descripciones y precios. -->
+  <!-- ============ PORTADA ============ -->
+  <section class="portada">
+    <div class="env">
       <div>
-        <h3 class="grupo g-rest">Restaurante <span class="pendiente">Por completar</span></h3>
-        <div class="plato">
-          <div><div class="n">Almuerzo del día</div><div class="d">Sopa, principio, carne y jugo</div></div>
-          <span class="guia"></span><span class="p">$0.000</span>
+        <span class="sello"><span class="punto"></span> Restaurante y cafetería · Pasto</span>
+        <h1>La mesa de siempre,<em>y el buñuelo que la acompaña.</em></h1>
+        <p class="entrada">
+          Somos un <b class="r">restaurante</b> en el corazón de Pasto. Y al lado, nuestra
+          <b class="c">cafetería</b>, de donde salen cada día los buñuelos y las empanadas
+          que nos hicieron conocidos.
+        </p>
+        <div class="acciones">
+          <a class="btn btn-1" href="https://wa.me/573150702323?text=Hola,%20me%20gustaría%20hacer%20un%20pedido" target="_blank" rel="noopener">
+            <svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>
+            Pedir por WhatsApp
+          </a>
+          <a class="btn btn-linea" href="#menu">Ver el menú</a>
         </div>
-        <div class="plato">
-          <div><div class="n">Plato a la carta</div><div class="d">Pendiente de definir</div></div>
-          <span class="guia"></span><span class="p">$0.000</span>
-        </div>
-        <div class="plato">
-          <div><div class="n">Desayuno</div><div class="d">Pendiente de definir</div></div>
-          <span class="guia"></span><span class="p">$0.000</span>
+        <div class="dato-rapido">
+          <span>🍽️ Mesa en el local</span>
+          <span>🛵 Domicilio</span>
+          <span>🛍️ Recoges en tienda</span>
         </div>
       </div>
 
-      <!-- EDITA AQUÍ (cafetería) -->
+      <div class="ilustra" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs>
+            <radialGradient id="fritura" cx="38%" cy="32%">
+              <stop offset="0%" stop-color="#FFE600"/>
+              <stop offset="52%" stop-color="#FFA000"/>
+              <stop offset="100%" stop-color="#C46A00"/>
+            </radialGradient>
+          </defs>
+          <!-- Sin plato ni aros: el buñuelo va solo. Al quitarles el marco
+               se agranda un 14% para que no quede flotando pequeño. -->
+          <g transform="translate(200 200) scale(1.14) translate(-200 -200)">
+            <g class="gira">
+              <circle cx="200" cy="200" r="132" fill="url(#fritura)"/>
+              <!-- tostaditos del buñuelo, en marrón de fritura -->
+              <g fill="#8A4200" opacity=".34">
+                <circle cx="152" cy="134" r="11"/><circle cx="246" cy="149" r="8.5"/>
+                <circle cx="266" cy="226" r="12"/><circle cx="186" cy="266" r="9.5"/>
+                <circle cx="130" cy="214" r="7.5"/><circle cx="214" cy="197" r="6.5"/>
+                <circle cx="165" cy="189" r="5"/><circle cx="236" cy="272" r="5.5"/>
+              </g>
+              <g fill="#FFE600" opacity=".6">
+                <circle cx="173" cy="155" r="5.5"/><circle cx="226" cy="238" r="6.5"/>
+                <circle cx="144" cy="248" r="4.5"/><circle cx="258" cy="182" r="4.5"/>
+              </g>
+            </g>
+          </g>
+          <!-- el vaporcito, también en marrón de fritura -->
+          <g stroke="#8A4200" stroke-width="6" stroke-linecap="round" fill="none" opacity=".24">
+            <path d="M168 44c-14-13 14-21 0-33"/>
+            <path d="M204 34c-14-13 14-21 0-33"/>
+            <path d="M240 44c-14-13 14-21 0-33"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LAS DOS UNIDADES ============ -->
+  <section class="seccion" id="unidades">
+    <div class="env">
+      <div class="titulo-sec revela">
+        <h2>Una casa, dos maneras de disfrutarla</h2>
+        <p>Siéntate a almorzar en el restaurante, o pasa rápido por la cafetería.</p>
+      </div>
+
+      <div class="unidades">
+
+        <article class="unidad u-restaurante revela" id="restaurante">
+          <div class="cabeza">
+            <div class="ico">
+              <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 3v7a2.5 2.5 0 0 0 5 0V3"/><path d="M6.5 10v11"/>
+                <path d="M17.5 3c-1.7 1.3-2.5 3.3-2.5 5.5 0 1.7.8 2.9 2.5 3.2V21"/>
+              </svg>
+            </div>
+            <div>
+              <span class="rotulo">La unidad principal</span>
+              <h3>El restaurante</h3>
+            </div>
+          </div>
+          <p>
+            El corazón del negocio. Ven a sentarte, pide a la mesa y come tranquilo,
+            con la sazón de casa que llevamos años sirviendo en la Calle 10.
+          </p>
+          <ul class="fichas">
+            <li class="destacada">Servicio a la mesa</li>
+            <li>Para llevar</li>
+            <li>Domicilio</li>
+          </ul>
+        </article>
+
+        <article class="unidad u-cafeteria revela" id="cafeteria">
+          <div class="cabeza">
+            <div class="ico">
+              <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 8h12v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/>
+                <path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M7 4v2M11 3v3"/>
+              </svg>
+            </div>
+            <div>
+              <span class="rotulo">Y su cafetería</span>
+              <h3>Los buñuelos</h3>
+            </div>
+          </div>
+          <p>
+            De la cafetería sale lo que más nos piden: buñuelos y empanadas recién fritos,
+            acompañados de un café caliente. Perfectos para el desayuno o el café de la tarde.
+          </p>
+          <ul class="fichas">
+            <li class="destacada">Buñuelos</li>
+            <li>Empanadas</li>
+            <li>Masa para llevar</li>
+          </ul>
+          <p></p>
+          <p class="nota-unidad">
+            Nuestra especialidad, y la razón por la que la gente vuelve:
+            dorados por fuera, suaves por dentro.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FRANJA: LA MASA ============ -->
+  <section class="franja" id="masa">
+    <div class="env revela">
       <div>
-        <h3 class="grupo g-caf">Cafetería</h3>
-        <div class="plato">
-          <div><div class="n">Buñuelo</div><div class="d">Recién frito, unidad</div></div>
-          <span class="guia"></span><span class="p">$0.000</span>
-        </div>
-        <div class="plato">
-          <div><div class="n">Empanada</div><div class="d">Con ají de la casa</div></div>
-          <span class="guia"></span><span class="p">$0.000</span>
-        </div>
-        <div class="plato">
-          <div><div class="n">Café</div><div class="d">Tinto, con leche o capuchino</div></div>
-          <span class="guia"></span><span class="p">$0.000</span>
-        </div>
-        <div class="plato">
-          <div><div class="n">Masa lista</div><div class="d">Para preparar en casa, por libra</div></div>
-          <span class="guia"></span><span class="p">$0.000</span>
-        </div>
-      </div>
-
-    </div>
-
-    <p class="aviso revela">
-      <span class="pendiente">Falta tu información</span><br>
-      <strong>Los platos del restaurante y todos los precios son de relleno.</strong>
-      Pásame el menú real y lo reemplazo. También puedes editarlo tú: está debajo de los
-      comentarios <code>&lt;!-- EDITA AQUÍ --&gt;</code> en <code>index.html</code>.
-    </p>
-  </div>
-</section>
-
-<!-- ============ UBICACIÓN Y HORARIOS ============ -->
-<section class="seccion" id="ubicacion" style="background:var(--gris-suave)">
-  <div class="env">
-    <div class="titulo-sec revela">
-      <h2>Ven a visitarnos</h2>
-      <p>Estamos en la Calle 10, en Pasto. Te esperamos.</p>
-    </div>
-
-    <div class="doble">
-      <div class="mapa revela">
-        <iframe
-          title="Mapa con la ubicación de La Aurora"
-          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=1.2138078,-77.2873488&hl=es&z=17&output=embed"></iframe>
-      </div>
-
-      <div class="revela">
-        <div class="contacto-fila">
-          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
-          <div>
-            <strong style="color:var(--vino)">Calle 10 #26-251</strong><br>
-            Pasto, Nariño · 520001<br>
-            <a href="https://www.google.com/maps/dir/?api=1&destination=1.2138078,-77.2873488" target="_blank" rel="noopener">Ver cómo llegar</a>
-          </div>
-        </div>
-
-        <div class="contacto-fila">
-          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h3.5l1.8 4.4-2.2 1.4a12.5 12.5 0 0 0 5.6 5.6l1.4-2.2 4.4 1.8V19a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.2 2 2 0 0 1 5 3Z"/></svg>
-          <div>
-            <a href="tel:+573150702323">315 070 2323</a><br>
-            <a class="enlace-wa" href="https://wa.me/573150702323" target="_blank" rel="noopener">
-              <svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg> Escríbenos por WhatsApp
-            </a>
-          </div>
-        </div>
-
-        <h3 style="font-size:20px;margin:30px 0 12px">
-          Horarios <span class="pendiente">Por confirmar</span>
-        </h3>
-        <!-- EDITA AQUÍ: solo está confirmado que abren a las 7:00 a.m. El resto es supuesto. -->
-        <ul class="horario">
-          <li><span class="dia">Lunes a viernes</span><span class="hr">7:00 a.m. – 8:00 p.m.</span></li>
-          <li><span class="dia">Sábado</span><span class="hr">7:00 a.m. – 8:00 p.m.</span></li>
-          <li><span class="dia">Domingo</span><span class="hr">7:00 a.m. – 2:00 p.m.</span></li>
-        </ul>
-        <p style="font-size:14.5px;color:var(--tinta-suave);margin:0">
-          De Google solo pude confirmar la apertura a las <strong>7:00 a.m.</strong>
-          Dime los horarios reales y los corrijo.
+        <span class="rotulo">De la cafetería</span>
+        <h2>La masa lista, para tu casa</h2>
+        <p>
+          ¿Reunión familiar, novena o antojo de domingo? Te vendemos la masa ya preparada
+          para que solo tengas que freírla. El sabor de La Aurora, en tu propia cocina.
         </p>
       </div>
+      <a class="btn btn-2" href="https://wa.me/573150702323?text=Hola,%20me%20gustaría%20pedir%20masa%20lista%20para%20bu%C3%B1uelos" target="_blank" rel="noopener">
+        <svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>
+        Pedir masa
+      </a>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- ============ MENÚ ============ -->
+  <section class="seccion" id="menu">
+    <div class="env">
+      <div class="titulo-sec revela">
+        <h2>Nuestro menú</h2>
+        <p>Lo del restaurante y lo de la cafetería, cada uno en su lugar.</p>
+      </div>
+
+      <div class="leyenda revela">
+        <span class="l-rest">Restaurante</span>
+        <span class="l-caf">Cafetería y buñuelos</span>
+      </div>
+
+      <div class="menu-doble revela">
+
+        <div class="columna c-rest">
+          <h3 class="grupo g-rest">Restaurante</h3>
+          <div class="plato">
+            <div><div class="n">Almuerzo del día</div><div class="d">Sopa, principio, proteína y jugo</div></div>
+            <span class="guia"></span><span class="p">$ 11.000</span>
+          </div>
+          <div class="plato">
+            <div><div class="n">Plato a la carta</div><div class="d">Carnes a tu elección, elige tu favorita</div></div>
+            <span class="guia"></span><span class="p">Desde $ 10.000</span>
+          </div>
+          <div class="plato">
+            <div><div class="n">Desayuno</div><div class="d">Huevos al gusto, con café o chocolate, prueba nuestro delicioso caldo de costilla</div></div>
+            <span class="guia"></span><span class="p">Desde $ 6.000</span>
+          </div>
+        </div>
+
+        <div class="columna c-caf">
+          <h3 class="grupo g-caf">Cafetería</h3>
+          <div class="plato">
+            <div><div class="n">Buñuelos pequeños</div><div class="d">Recién fritos, porción por 6 unidades</div></div>
+            <span class="guia"></span><span class="p">$ 2.000</span>
+          </div>
+          <div class="plato">
+            <div><div class="n">Buñuelos grandes</div><div class="d">Suave y esponjosito, por unidad</div></div>
+            <span class="guia"></span><span class="p">$ 2.700</span>
+          </div>
+          <div class="plato">
+            <div><div class="n">Empanada</div><div class="d">De añejo o de harina con ají de la casa</div></div>
+            <span class="guia"></span><span class="p">$ 1.500</span>
+          </div>
+          <div class="plato">
+            <div><div class="n">Café</div><div class="d">Tinto o con leche</div></div>
+            <span class="guia"></span><span class="p">Desde $ 2.000</span>
+          </div>
+          <div class="plato">
+            <div><div class="n">Masa lista</div><div class="d">Para preparar en casa, por libra</div></div>
+            <span class="guia"></span><span class="p">$ 8.000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ UBICACIÓN Y HORARIOS ============ -->
+  <section class="seccion" id="ubicacion" style="background:var(--gris-suave)">
+    <div class="env">
+      <div class="titulo-sec revela">
+        <h2>Ven a visitarnos</h2>
+        <p>Estamos en el barrio La Aurora, cerca de Unicentro. Te esperamos.</p>
+      </div>
+
+      <div class="doble">
+        <div class="mapa revela">
+          <iframe
+                  title="Mapa con la ubicación de La Aurora"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=1.2138078,-77.2873488&hl=es&z=17&output=embed"></iframe>
+        </div>
+
+        <div class="revela">
+          <div class="contacto-fila">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <div>
+              <strong style="color:var(--tinta)">Calle 10 #26-251</strong><br>
+              Pasto, Nariño<br>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=1.2138078,-77.2873488" target="_blank" rel="noopener">Ver cómo llegar</a>
+            </div>
+          </div>
+
+          <h3 style="font-size:20px;margin:30px 0 12px">
+            Horarios
+          </h3>
+          <ul class="horario">
+            <li><span class="dia">Lunes a sábados</span><span class="hr">7:00 a.m. – 6:00 p.m.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
 </main>
 
@@ -593,21 +673,22 @@ h1,h2,h3,h4{
 <footer class="pie">
   <div class="env">
     <div>
+      <!-- Mismo logo que la barra: reemplaza el placeholder por el <img> -->
       <div class="marca" style="font-size:23px">
-        <svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true">
-          <circle cx="17" cy="17" r="15" fill="#FFA000"/><circle cx="17" cy="17" r="4.6" fill="#601616"/>
-        </svg>
-        La Aurora
+        <img src="assets/logo-claro.svg" alt="La Aurora">
       </div>
       <p style="margin:0;max-width:36ch">Restaurante y cafetería en Pasto. Servicio a la mesa, y buñuelos y empanadas recién fritos todos los días.</p>
     </div>
     <div>
       <h4>Contacto</h4>
       <ul>
-        <li><a href="tel:+573150702323">315 070 2323</a></li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h3.5l1.8 4.4-2.2 1.4a12.5 12.5 0 0 0 5.6 5.6l1.4-2.2 4.4 1.8V19a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.2 2 2 0 0 1 5 3Z"/></svg>
+          <a href="tel:+573150702323">315 070 2323</a>
+        </li>
         <li>
           <svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>
-          <a href="https://wa.me/573150702323" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://wa.me/573150702323?text=Hola,%20me%20gustaría%20hacer%20un%20pedido" target="_blank" rel="noopener">WhatsApp</a>
         </li>
         <li>Calle 10 #26-251, Pasto</li>
       </ul>
@@ -620,34 +701,34 @@ h1,h2,h3,h4{
       </ul>
     </div>
   </div>
-  <div class="env legal">© <span id="anio">2026</span> La Aurora · Pasto, Nariño, Colombia</div>
+  <div class="env legal">© Todos los derechos reservados <span id="anio">2026</span> La Aurora · Pasto, Nariño, Colombia</div>
 </footer>
 
-<a class="flotante" href="https://wa.me/573150702323?text=Hola%20La%20Aurora%2C%20quiero%20hacer%20un%20pedido"
+<a class="flotante" href="https://wa.me/573150702323?text=Hola,%20me%20gustaría%20hacer%20un%20pedido"
    target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
   <svg aria-hidden="true"><use href="#wa"/></svg>
 </a>
 
 <script>
-// Año actual en el pie
-document.getElementById('anio').textContent = new Date().getFullYear();
+  // Año actual en el pie
+  document.getElementById('anio').textContent = new Date().getFullYear();
 
-// Sombra de la barra al bajar
-const barra = document.getElementById('barra');
-const alScroll = () => barra.classList.toggle('pegada', window.scrollY > 8);
-alScroll();
-addEventListener('scroll', alScroll, {passive:true});
+  // Sombra de la barra al bajar
+  const barra = document.getElementById('barra');
+  const alScroll = () => barra.classList.toggle('pegada', window.scrollY > 8);
+  alScroll();
+  addEventListener('scroll', alScroll, {passive:true});
 
-// Aparición progresiva de las secciones
-const obs = new IntersectionObserver((entradas) => {
-  entradas.forEach((e) => {
-    if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+  // Aparición progresiva de las secciones
+  const obs = new IntersectionObserver((entradas) => {
+    entradas.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -40px'});
+  document.querySelectorAll('.revela').forEach((el, i) => {
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
   });
-}, {threshold:0.12, rootMargin:'0px 0px -40px'});
-document.querySelectorAll('.revela').forEach((el, i) => {
-  el.style.transitionDelay = (i % 4) * 70 + 'ms';
-  obs.observe(el);
-});
 </script>
 </body>
 </html>
