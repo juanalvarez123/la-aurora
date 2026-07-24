@@ -8,10 +8,9 @@
   <meta name="theme-color" content="#601616">
 
   <!-- Ícono de pestaña: el monograma "La A" sobre cuadro vino -->
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <!-- PENDIENTE: exportar estos dos desde favicon.svg y descomentar
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- PENDIENTE: exportar este desde favicon.svg y descomentar
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   -->
 
   <!-- Tipografía de marca: Domine (títulos) + Work Sans (cuerpo) -->
@@ -24,8 +23,8 @@
   <meta property="og:description" content="Restaurante y cafetería. Buñuelos y empanadas recién fritos, y masa lista para preparar en casa. Cl. 10 #26-251, Pasto.">
   <meta property="og:type" content="restaurant">
   <meta property="og:locale" content="es_CO">
+  <meta property="og:url" content="https://www.restaurantelaaurora.com">
   <!-- PENDIENTE: cuando conectemos el dominio y tengas una foto, descoméntalo y ajusta la URL
-  <meta property="og:url" content="https://TU-DOMINIO.com">
   <meta property="og:image" content="https://TU-DOMINIO.com/img/portada.jpg">
   -->
 
@@ -165,6 +164,23 @@
       height:56px;width:186px;border-color:rgba(255,255,255,.4);
       background:rgba(255,255,255,.07);color:rgba(255,253,242,.8);
     }
+    /* ---------- Botón hamburguesa ----------
+       Va absoluto a la izquierda, fuera del flujo flex, para que no le
+       robe espacio a la marca y el logo siga quedando en el centro real
+       de la barra y no en el centro de lo que sobra.                   */
+    .hamburguesa{
+      display:none;                 /* en escritorio no aparece */
+      position:absolute;left:clamp(20px,5vw,40px);top:50%;transform:translateY(-50%);
+      width:44px;height:44px;place-items:center;
+      background:transparent;border:0;border-radius:10px;padding:0;
+      color:var(--tinta);cursor:pointer;transition:background .2s;
+    }
+    .hamburguesa:hover{background:var(--gris-suave)}
+    /* El icono cambia de rayas a equis según el estado del botón */
+    .hamburguesa .cerrar{display:none}
+    .hamburguesa[aria-expanded="true"] .abrir{display:none}
+    .hamburguesa[aria-expanded="true"] .cerrar{display:block}
+
     .nav{margin-left:auto;display:flex;gap:30px}
     /* Cada enlace de unidad lleva un punto con su color: el menú también
        enseña quién es quién antes de que bajes. */
@@ -179,7 +195,33 @@
     .nav a:hover{color:var(--tinta);border-bottom-color:var(--gris)}
     .nav a.n-rest:hover{color:var(--verde-osc);border-bottom-color:var(--verde)}
     .nav a.n-caf:hover{color:var(--naranja-osc);border-bottom-color:var(--naranja)}
-    @media (max-width:860px){.nav{display:none}}
+    /* En pantallas estrechas el menú se pliega tras la hamburguesa y el
+       logo se centra: el auto de ambos lados reparte el sobrante por igual. */
+    @media (max-width:860px){
+      .barra .env{position:relative}
+      .hamburguesa{display:grid}
+      .marca{margin-inline:auto}
+
+      /* El mismo <nav> pasa a ser un panel desplegable bajo la barra */
+      .nav{
+        display:none;
+        position:absolute;top:100%;left:0;right:0;
+        flex-direction:column;gap:0;margin:0;
+        background:var(--blanco);
+        border-bottom:1px solid var(--borde);
+        box-shadow:0 14px 26px rgba(24,20,20,.11);
+        padding:4px clamp(20px,5vw,40px) 10px;
+      }
+      .nav.abierto{display:flex}
+      .nav a{font-size:16.5px;padding-block:15px;border-bottom:1px solid var(--borde)}
+      .nav a:last-child{border-bottom:0}
+      /* Aquí el borde inferior separa filas, no subraya: al pasar el
+         mouse solo cambia el texto, no la línea. */
+      .nav a:hover,
+      .nav a.n-rest:hover,
+      .nav a.n-caf:hover{border-bottom-color:var(--borde)}
+      .nav a:last-child:hover{border-bottom-color:transparent}
+    }
 
     /* ---------- Botones ---------- */
     .btn{
@@ -356,10 +398,10 @@
     }
     .mapa iframe{width:100%;height:100%;border:0;display:block}
     .horario{list-style:none;margin:0 0 22px;padding:0}
-    .horario li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--borde);font-size:16px}
+    .horario li{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--borde);font-size:16px}
     .horario li:last-child{border-bottom:0}
     .horario .dia{color:var(--tinta-suave)}
-    .horario .hr{font-weight:600;color:var(--tinta);font-variant-numeric:tabular-nums}
+    .horario .hr{font-weight:600;color:var(--tinta);font-variant-numeric:tabular-nums;text-align:right}
     .contacto-fila{display:flex;align-items:flex-start;gap:13px;margin-bottom:20px}
     .contacto-fila>svg{flex:none;margin-top:3px;color:var(--verde-osc)}
     .contacto-fila a{color:var(--verde-osc);text-decoration:none;border-bottom:1px solid var(--verde-borde);font-weight:500}
@@ -410,16 +452,21 @@
 <!-- ============ BARRA ============ -->
 <header class="barra" id="barra">
   <div class="env">
-    <!-- ==========================================================
-         LOGO — PLACEHOLDER
-         Cuando tengas la imagen: guárdala como  img/logo.png
-         (o .svg / .webp), borra el <span class="logo-ph"> de abajo
-         y descomenta el <img>. Se verá a 50 px de alto.
-         ========================================================== -->
+    <button class="hamburguesa" id="btn-menu" type="button"
+            aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <svg class="abrir" width="26" height="26" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+      <svg class="cerrar" width="26" height="26" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"/>
+      </svg>
+    </button>
     <a class="marca" href="#inicio" aria-label="La Aurora · inicio">
       <img src="assets/logo.svg" alt="La Aurora">
     </a>
-    <nav class="nav" aria-label="Principal">
+    <nav class="nav" id="menu-principal" aria-label="Principal">
       <a href="#inicio">Inicio</a>
       <a class="n-rest" href="#restaurante">Restaurante</a>
       <a class="n-caf" href="#cafeteria">Cafetería</a>
@@ -657,7 +704,7 @@
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
             <div>
               <strong style="color:var(--tinta)">Calle 10 #26-251</strong><br>
-              Pasto, Nariño<br>
+              Barrio La Aurora, Pasto<br>
               <a href="https://www.google.com/maps/dir/?api=1&destination=1.2138078,-77.2873488" target="_blank" rel="noopener">Ver cómo llegar</a>
             </div>
           </div>
@@ -667,6 +714,7 @@
           </h3>
           <ul class="horario">
             <li><span class="dia">Lunes a sábados</span><span class="hr">7:00 a.m. – 6:00 p.m.</span></li>
+            <li><span class="dia">Domingos y festivos</span><span class="hr">Solo diciembre, fin de año y carnavales</span></li>
           </ul>
         </div>
       </div>
@@ -683,7 +731,7 @@
       <div class="marca" style="font-size:23px">
         <img src="assets/logo-claro.svg" alt="La Aurora">
       </div>
-      <p style="margin:0;max-width:36ch">Restaurante y cafetería en Pasto. Servicio a la mesa, y buñuelos y empanadas recién fritos todos los días.</p>
+      <p style="margin:0;max-width:36ch">Restaurante y cafetería en Pasto. Servicio a la mesa, buñuelos y empanadas recién fritos todos los días.</p>
     </div>
     <div>
       <h4>Contacto</h4>
@@ -696,7 +744,7 @@
           <svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>
           <a href="https://wa.me/573150702323?text=Hola,%20me%20gustaría%20hacer%20un%20pedido" target="_blank" rel="noopener">WhatsApp</a>
         </li>
-        <li>Calle 10 #26-251, Pasto</li>
+        <li>Calle 10 #26-251, Barrio La Aurora, Pasto</li>
       </ul>
     </div>
     <div>
@@ -718,6 +766,23 @@
 <script>
   // Año actual en el pie
   document.getElementById('anio').textContent = new Date().getFullYear();
+
+  // Menú hamburguesa: abre y cierra el panel en pantallas estrechas
+  const btnMenu = document.getElementById('btn-menu');
+  const menu = document.getElementById('menu-principal');
+  const pintarMenu = (abierto) => {
+    menu.classList.toggle('abierto', abierto);
+    btnMenu.setAttribute('aria-expanded', String(abierto));
+    btnMenu.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+  };
+  btnMenu.addEventListener('click', () => pintarMenu(!menu.classList.contains('abierto')));
+  // Al tocar un enlace el panel estorba: se cierra y deja ver el salto
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) pintarMenu(false); });
+  // Escape cierra, y tocar fuera de la barra también
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') pintarMenu(false); });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('#barra')) pintarMenu(false);
+  });
 
   // Sombra de la barra al bajar
   const barra = document.getElementById('barra');
