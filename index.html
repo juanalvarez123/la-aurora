@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>La Aurora · Restaurante y cafetería en Pasto</title>
-  <meta name="description" content="Restaurante y cafetería en Pasto, Nariño. Ven a almorzar o pasa por la cafetería: buñuelos y empanadas recién fritos, y masa lista para preparar en casa. Domicilios y recogida en tienda.">
+  <meta name="description" content="Restaurante y cafetería en Pasto, Nariño. Ven a almorzar o pasa por la cafetería: buñuelos y empanadas recién fritos, y la masa lista para preparar en casa. Domicilios y recogida en tienda.">
   <meta name="theme-color" content="#601616">
 
   <!-- Ícono de pestaña: el monograma "La A" sobre cuadro vino -->
@@ -20,7 +20,7 @@
 
   <!-- Open Graph: así se ve el enlace cuando lo compartes por WhatsApp o Facebook -->
   <meta property="og:title" content="La Aurora · Restaurante y cafetería en Pasto">
-  <meta property="og:description" content="Restaurante y cafetería. Buñuelos y empanadas recién fritos, y masa lista para preparar en casa. Cl. 10 #26-251, Pasto.">
+  <meta property="og:description" content="Restaurante y cafetería. Buñuelos y empanadas recién fritos, y la masa lista para preparar en casa. Cl. 10 #26-251, Pasto.">
   <meta property="og:type" content="restaurant">
   <meta property="og:locale" content="es_CO">
   <meta property="og:url" content="https://www.restaurantelaaurora.com">
@@ -34,7 +34,7 @@
       "@context": "https://schema.org",
       "@type": "Restaurant",
       "name": "La Aurora",
-      "description": "Restaurante y cafetería en Pasto. En la cafetería, buñuelos y empanadas recién fritos, y masa lista para preparar en casa.",
+      "description": "Restaurante y cafetería en Pasto. En la cafetería, buñuelos y empanadas recién fritos, y la masa lista para preparar en casa.",
       "servesCuisine": "Colombiana",
       "priceRange": "$",
       "telephone": "+57 315 070 2323",
@@ -273,13 +273,16 @@
       padding:6px 14px;border-radius:999px;
     }
 
-    /* Ilustración del buñuelo (mientras llegan las fotos)
-       OPCIÓN 3: sin plato ni aros alrededor. Solo el buñuelo, suelto
-       sobre el blanco, con una sombra suave que le da profundidad.   */
-    .ilustra{position:relative;aspect-ratio:1;max-width:430px;margin-inline:auto;width:100%}
-    .ilustra svg{width:100%;height:100%;filter:drop-shadow(0 20px 40px rgba(196,106,0,.28))}
-    .gira{transform-origin:center;animation:gira 46s linear infinite}
-    @keyframes gira{to{transform:rotate(360deg)}}
+    /* Foto del buñuelo en la portada
+       Solo el buñuelo, suelto sobre el blanco. El PNG tiene fondo
+       transparente, así que la sombra sigue su contorno y no un cuadro.
+       zoom va en % del tamaño original de la foto (100% = tal cual).
+       max-width evita que se salga de la columna en pantallas estrechas. */
+    .ilustra{display:grid;place-items:center}
+    .ilustra img{
+      zoom:120%;max-width:100%;height:auto;
+      filter:drop-shadow(0 20px 40px rgba(196,106,0,.28));
+    }
 
     /* ---------- Títulos de sección ---------- */
     .titulo-sec{text-align:center;max-width:60ch;margin:0 auto clamp(38px,6vw,58px)}
@@ -504,39 +507,7 @@
       </div>
 
       <div class="ilustra" aria-hidden="true">
-        <svg viewBox="0 0 400 400">
-          <defs>
-            <radialGradient id="fritura" cx="38%" cy="32%">
-              <stop offset="0%" stop-color="#FFE600"/>
-              <stop offset="52%" stop-color="#FFA000"/>
-              <stop offset="100%" stop-color="#C46A00"/>
-            </radialGradient>
-          </defs>
-          <!-- Sin plato ni aros: el buñuelo va solo. Al quitarles el marco
-               se agranda un 14% para que no quede flotando pequeño. -->
-          <g transform="translate(200 200) scale(1.14) translate(-200 -200)">
-            <g class="gira">
-              <circle cx="200" cy="200" r="132" fill="url(#fritura)"/>
-              <!-- tostaditos del buñuelo, en marrón de fritura -->
-              <g fill="#8A4200" opacity=".34">
-                <circle cx="152" cy="134" r="11"/><circle cx="246" cy="149" r="8.5"/>
-                <circle cx="266" cy="226" r="12"/><circle cx="186" cy="266" r="9.5"/>
-                <circle cx="130" cy="214" r="7.5"/><circle cx="214" cy="197" r="6.5"/>
-                <circle cx="165" cy="189" r="5"/><circle cx="236" cy="272" r="5.5"/>
-              </g>
-              <g fill="#FFE600" opacity=".6">
-                <circle cx="173" cy="155" r="5.5"/><circle cx="226" cy="238" r="6.5"/>
-                <circle cx="144" cy="248" r="4.5"/><circle cx="258" cy="182" r="4.5"/>
-              </g>
-            </g>
-          </g>
-          <!-- el vaporcito, también en marrón de fritura -->
-          <g stroke="#8A4200" stroke-width="6" stroke-linecap="round" fill="none" opacity=".24">
-            <path d="M168 44c-14-13 14-21 0-33"/>
-            <path d="M204 34c-14-13 14-21 0-33"/>
-            <path d="M240 44c-14-13 14-21 0-33"/>
-          </g>
-        </svg>
+        <img src="assets/bunuelito.png" alt="Buñuelito">
       </div>
     </div>
   </section>
@@ -618,9 +589,9 @@
           para que solo tengas que freírla. El sabor de La Aurora, en tu propia cocina.
         </p>
       </div>
-      <a class="btn btn-2" href="https://wa.me/573150702323?text=Hola,%20me%20gustaría%20pedir%20masa%20lista%20para%20bu%C3%B1uelos" target="_blank" rel="noopener">
+      <a class="btn btn-2" href="https://wa.me/573150702323?text=Hola,%20me%20gustaría%20pedir%20la%20masa%20lista%20para%20bu%C3%B1uelos" target="_blank" rel="noopener">
         <svg class="ico-wa" aria-hidden="true"><use href="#wa"/></svg>
-        Pedir masa
+        Pedir la masa
       </a>
     </div>
   </section>
@@ -751,7 +722,8 @@
       <h4>Síguenos</h4>
       <ul>
         <li><a href="https://www.facebook.com/laaurora.restaurante" target="_blank" rel="noopener">Facebook</a></li>
-        <li><a href="https://www.instagram.com/restaurante.laaurora/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.instagram.com/laaurora.restaurante" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@laaurora.restaurante" target="_blank" rel="noopener">TikTok</a></li>
       </ul>
     </div>
   </div>
