@@ -3,7 +3,6 @@
 (() => {
   const ARCHIVO = 'assets/menu.pdf';
   const caja = document.getElementById('menu-completo');
-  const nota = document.getElementById('menu-nota');
 
   // Si PDF.js no llegó (sin conexión al CDN), se ofrece WhatsApp en su lugar
   const mostrarError = () => {
@@ -59,7 +58,6 @@
     }
     await dibujarTodas();
     caja.removeAttribute('aria-busy');
-    if (matchMedia('(pointer:coarse)').matches) nota.hidden = false;
 
     // Si cambia el ancho (girar el celular, cambiar la ventana) se vuelve a dibujar
     let espera;
