@@ -2,19 +2,34 @@
 
 Landing page del restaurante y cafetería **La Aurora** — Calle 10 #26-251, Pasto, Nariño.
 
-Es un solo archivo, `index.html`, sin dependencias ni proceso de compilación.
-Para verla, ábrelo con doble clic en cualquier navegador.
+Son dos páginas sin proceso de compilación:
+
+- `index.html`: la portada, con el menú resumido.
+- `menu.html`: el menú completo. Dibuja `assets/menu.pdf` dentro de la página con
+  [PDF.js](https://mozilla.github.io/pdf.js/), así nadie sale del sitio ni descarga el PDF.
+
+Las dos comparten `assets/estilos.css` y `assets/sitio.js`.
+
+Para verla en tu computador hace falta un servidor local (abriendo `menu.html` con
+doble clic el menú no carga, porque el navegador bloquea la lectura del PDF):
+
+```bash
+python3 -m http.server 8765
+```
+
+y abre <http://localhost:8765>.
 
 ## Cómo editarla
 
-Todo el contenido está dentro de `index.html`. Busca los comentarios `<!-- EDITA AQUÍ -->`
+El contenido está en `index.html` y `menu.html`. Busca los comentarios `<!-- EDITA AQUÍ -->`
 para los puntos que se cambian con más frecuencia:
 
 | Qué | Dónde |
 |---|---|
-| Platos y precios | Sección `<!-- ============ MENÚ ============ -->` |
+| Platos y precios (resumen) | Sección `<!-- ============ MENÚ ============ -->` de `index.html` |
+| Menú completo | Reemplaza `assets/menu.pdf` por el PDF nuevo, con el mismo nombre |
 | Horarios | Sección `<!-- ====== UBICACIÓN Y HORARIOS ====== -->` |
-| Teléfono / WhatsApp | Busca `573150702323` (aparece en 5 enlaces) |
+| Teléfono / WhatsApp | Busca `573150702323` en `index.html`, `menu.html` y `assets/menu.js` |
 | Dirección y mapa | Busca las coordenadas `1.2138078,-77.2873488` |
 
 ## Pendientes
