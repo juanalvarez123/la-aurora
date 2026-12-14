@@ -357,9 +357,8 @@ h1,h2,h3,h4{
 .revela{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .revela.visible{opacity:1;transform:none}
 
-/* ---------- Enlace al menú completo (bajo el menú resumido de la portada) ---------- */
-.ver-menu{text-align:center;margin-top:clamp(30px,4vw,42px)}
-.ver-menu p{margin:0 0 14px;color:var(--tinta-suave);font-size:16px}
+/* ---------- Enlace al menú completo (bajo el título "Nuestro menú") ---------- */
+.ver-menu{margin-top:22px}
 
 /* ---------- Página del menú completo (menu.html) ----------
    El PDF se dibuja con PDF.js dentro de la página: nadie sale del
