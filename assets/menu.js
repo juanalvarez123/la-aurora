@@ -1,7 +1,11 @@
-// Dibuja assets/menu.pdf dentro de la página con PDF.js: una hoja por
-// página del PDF. Nada se descarga como archivo ni se abre fuera del sitio.
+// Dibuja los PDF del menú dentro de la página con PDF.js: una hoja por
+// página, en el orden de la lista. Nada se descarga ni se abre fuera del sitio.
 (() => {
-  const ARCHIVO = 'assets/menu.pdf';
+  // EDITA AQUÍ: los PDF que se muestran, de arriba hacia abajo
+  const MENUS = [
+    {archivo:'assets/menu-bunuelitos.pdf', nombre:'Menú de buñuelos'},
+    {archivo:'assets/menu.pdf',            nombre:'Menú de La Aurora'},
+  ];
   const caja = document.getElementById('menu-completo');
 
   // Si PDF.js no llegó (sin conexión al CDN), se ofrece WhatsApp en su lugar
@@ -24,7 +28,7 @@
   let anchoDibujado = 0;
 
   // Se dibuja con más píxeles que los de pantalla para que el menú siga
-  // nítida cuando la amplían con los dedos; el tope cuida la memoria del celular.
+  // nítido cuando la amplían con los dedos; el tope cuida la memoria del celular.
   const dibujar = async ({pagina, canvas, hoja}) => {
     const ancho = hoja.clientWidth;
     const escala = Math.min(ancho * (window.devicePixelRatio || 1) * 1.5, 2000)
@@ -41,20 +45,29 @@
     return Promise.all(hojas.map(dibujar));
   };
 
-  pdfjsLib.getDocument(ARCHIVO).promise.then(async (pdf) => {
+  // Los PDF se piden a la vez; si uno falla se muestran los demás
+  Promise.all(MENUS.map(({archivo}) =>
+    pdfjsLib.getDocument(archivo).promise.catch(() => null)
+  )).then(async (pdfs) => {
+    if (!pdfs.some(Boolean)) throw new Error('No cargó ningún PDF del menú');
     caja.innerHTML = '';
-    for (let n = 1; n <= pdf.numPages; n++) {
-      const pagina = await pdf.getPage(n);
-      const v = pagina.getViewport({scale:1});
-      const hoja = document.createElement('div');
-      hoja.className = 'menu-hoja cargando';
-      hoja.style.aspectRatio = `${v.width} / ${v.height}`;
-      const canvas = document.createElement('canvas');
-      canvas.setAttribute('role', 'img');
-      canvas.setAttribute('aria-label', `Menú de La Aurora, página ${n} de ${pdf.numPages}`);
-      hoja.append(canvas);
-      caja.append(hoja);
-      hojas.push({pagina, canvas, hoja});
+    for (const [i, pdf] of pdfs.entries()) {
+      if (!pdf) continue;
+      for (let n = 1; n <= pdf.numPages; n++) {
+        const pagina = await pdf.getPage(n);
+        const v = pagina.getViewport({scale:1});
+        const hoja = document.createElement('div');
+        hoja.className = 'menu-hoja cargando';
+        hoja.style.aspectRatio = `${v.width} / ${v.height}`;
+        const canvas = document.createElement('canvas');
+        canvas.setAttribute('role', 'img');
+        canvas.setAttribute('aria-label', pdf.numPages > 1
+          ? `${MENUS[i].nombre}, página ${n} de ${pdf.numPages}`
+          : MENUS[i].nombre);
+        hoja.append(canvas);
+        caja.append(hoja);
+        hojas.push({pagina, canvas, hoja});
+      }
     }
     await dibujarTodas();
     caja.removeAttribute('aria-busy');
